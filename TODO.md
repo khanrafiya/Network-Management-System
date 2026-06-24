@@ -35,4 +35,6 @@ mongoose.connect(process.env.MONGO_URI).then(async () => {
 ## Step 4: Provide “first page” output
 - [ ] Confirm the Dashboard UI renders and capture/describe how to view it.
 
-nfind /Users/apple/Desktop -name "server.js" 2>/dev/null
+nfind /Users/apple/Desktop -name "server.js" 2>/dev/nullcd /Users/apple/Desktop/NMS
+git remote set-url origin https://github.com/khanrafiya/Network-Management-System.git
+git push -u origin main
